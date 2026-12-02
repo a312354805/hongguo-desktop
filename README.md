@@ -6,21 +6,17 @@
 
 [Windows 下载](#windows-下载安装) · [果子TV 介绍与安装](#果子tv) · [GitHub 发行版](https://github.com/a312354805/hongguo-desktop/releases) · [Gitee 发行版](https://gitee.com/weboo_admin/hongguo-desktop/releases) · [反馈问题](https://github.com/a312354805/hongguo-desktop/issues)
 
-> **Windows 1.1.54** · Windows 10 / 11 x64 · 约 **29.44 MiB**。
+> **Windows 1.1.55** · Windows 10 / 11 x64 · 约 **29.44 MiB**。
 
-> **果子TV 1.0.20** · Android 8.0 及以上 · 约 **10.14 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
+> **果子TV 1.0.24** · Android 5.0 及以上 · 约 **10.57 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
 
 ## Windows 下载安装
 
-**可选更新**
-
-如遇切集时提示“视频尚未播完，数据流已提前结束”或出现闪屏，建议更新；未遇到上述问题的用户可暂不更新。
-
-1. 打开 [Windows 1.1.54 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.54)，下载名称以 `x64-setup.exe` 结尾的安装包。
+1. 打开 [Windows 1.1.55 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.55)，下载名称以 `x64-setup.exe` 结尾的安装包。
 2. 运行安装程序，完成安装后打开「红果桌面版」。
 3. 从「发现」直接开始浏览，或通过分类剧库、搜索、排行榜寻找想看的内容。
 
-**[下载 1.1.54 安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.54/hongguo-desktop-1.1.54-remote-signing-x64-setup.exe)** · **[Gitee 下载](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.54/hongguo-desktop-1.1.54-remote-signing-x64-setup.exe)**
+**[下载 1.1.55 安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.55/hongguo-desktop-1.1.55-remote-signing-x64-setup.exe)** · **[Gitee 下载](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.55/hongguo-desktop-1.1.55-remote-signing-x64-setup.exe)**
 
 - 面向 Windows 10 / 11 的 x64 设备。
 - 不需要另外安装 Node.js、Docker，或手动配置本地内容服务。
@@ -34,13 +30,13 @@ FFmpeg 不再随安装包分发，首次需要兼容转码时自动下载约 82 
 Release 同时提供 `SHA256SUMS.txt` 和应用内更新使用的 `.sig` 文件。普通安装只需下载 `.exe`。需要校验时，可在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\hongguo-desktop-1.1.54-remote-signing-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\hongguo-desktop-1.1.55-remote-signing-x64-setup.exe -Algorithm SHA256
 ```
 
-1.1.54 安装包的 SHA-256：
+1.1.55 安装包的 SHA-256：
 
 ```text
-9dcd893b8f5a660f950cce636076fc3da7e676d3e1c77c8b981d728aea3443be
+f0d0b422c65e1d569f3816a740e6da4e91e1905d4395da0ac610975091b48876
 ```
 
 ## Windows 界面预览
@@ -116,6 +112,12 @@ Get-FileHash .\hongguo-desktop-1.1.54-remote-signing-x64-setup.exe -Algorithm SH
 - 覆盖安装保留应用数据。重要片单建议先通过设置导出 JSON 备份。
 - 收藏、稍后再看、观看记录和播放设置保存在本机用户数据目录；登录后可使用对应的云端同步能力。
 - 本仓库提供 GitHub 下载入口；应用内更新继续使用客户端配置的更新渠道。
+
+### 1.1.55 更新摘要
+
+- 启动后在后台检查播放接口，主窗口照常打开。
+- 当两个播放样本都返回空响应时，自动换领一次设备并立即复检。新设备仍无法播放时，停止自动换领。
+- 网络超时、服务暂时异常或播放组件下载失败时，保留原设备。此前失败的播放可手动重试。
 
 ### 1.1.54 更新摘要
 
@@ -318,9 +320,9 @@ Get-FileHash .\hongguo-desktop-1.1.54-remote-signing-x64-setup.exe -Algorithm SH
 
 ### 下载安装
 
-**果子TV 1.0.20**：**[Gitee 下载 APK](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/tv-v1.0.20/guozi-tv-1.0.20-universal.apk)** · **[GitHub 下载 APK](https://github.com/a312354805/hongguo-desktop/releases/download/tv-v1.0.20/guozi-tv-1.0.20-universal.apk)**。
+**果子TV 1.0.24**：**[Gitee 下载 APK](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/tv-v1.0.24/guozi-tv-1.0.24-universal.apk)** · **[GitHub 下载 APK](https://github.com/a312354805/hongguo-desktop/releases/download/tv-v1.0.24/guozi-tv-1.0.24-universal.apk)**。
 
-[TV 1.0.20 Gitee 发行页](https://gitee.com/weboo_admin/hongguo-desktop/releases/tag/tv-v1.0.20) · [GitHub 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/tv-v1.0.20)
+[TV 1.0.24 Gitee 发行页](https://gitee.com/weboo_admin/hongguo-desktop/releases/tag/tv-v1.0.24) · [GitHub 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/tv-v1.0.24)
 
 1. 下载 APK，通过 U 盘、电视文件管理器或 ADB 传到电视上安装。
 2. 如系统询问，允许当前文件管理器或安装来源安装应用。
@@ -328,7 +330,7 @@ Get-FileHash .\hongguo-desktop-1.1.54-remote-signing-x64-setup.exe -Algorithm SH
 
 运行时不需要电脑、Node.js 或 Docker。浏览内容和播放视频需要联网，内容可用性取决于来源接口及网络情况。
 
-- 最低 Android 8.0（API 26）。
+- 最低 Android 5.0（API 21）。内容功能需要 WebView 66 或以上。
 - 已针对 Android 9 / WebView 66 增加兼容处理；不同电视型号仍可能存在 WebView、网络或系统解码能力差异。
 - 当前包名为 com.hongguotv.redesign；相同包名且签名一致时可覆盖安装并保留应用数据。
 
@@ -347,7 +349,7 @@ Get-FileHash .\hongguo-desktop-1.1.54-remote-signing-x64-setup.exe -Algorithm SH
 在已配置 ADB 并连接电视后执行：
 
 ```sh
-adb install -r guozi-tv-1.0.20-universal.apk
+adb install -r guozi-tv-1.0.24-universal.apk
 ```
 
 #### 安装包校验
@@ -357,8 +359,14 @@ adb install -r guozi-tv-1.0.20-universal.apk
 当前 APK 的 SHA-256：
 
 ```text
-68f1ff048ae7c2b41ca86bc65f2a52d45924f9f5989b527f23696308e8db07d6
+972de127ef057205929f864857a6cce7b68d218e4aa660227493f8e493096432
 ```
+
+### 1.0.24 更新摘要
+
+- 新增启动播放自检。确认短剧和影片样本都返回空响应后，自动换领一次设备并复检。此前失败的播放可手动重试。
+- 搜索与桌面端对齐，显示综合、剧集等分类，支持按内容类型筛选和加载更多。搜索结果可查看封面、简介、集数和评分。
+- 最低安装要求调整为 Android 5.0，改善 Android 5–7 上设备领取和组件下载的 HTTPS 兼容性。内容功能需要 WebView 66 或以上。
 
 ### 1.0.20 更新摘要
 
