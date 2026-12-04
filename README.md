@@ -6,17 +6,17 @@
 
 [Windows 下载](#windows-下载安装) · [果子TV 介绍与安装](#果子tv) · [GitHub 发行版](https://github.com/a312354805/hongguo-desktop/releases) · [Gitee 发行版](https://gitee.com/weboo_admin/hongguo-desktop/releases) · [反馈问题](https://github.com/a312354805/hongguo-desktop/issues)
 
-> **Windows 1.1.55** · Windows 10 / 11 x64 · 约 **29.44 MiB**。
+> **Windows 1.1.60** · Windows 10 / 11 x64 · 约 **29.26 MiB**。
 
-> **果子TV 1.0.24** · Android 5.0 及以上 · 约 **10.57 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
+> **果子TV 1.0.27** · Android 5.0 及以上 · 约 **10.58 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
 
 ## Windows 下载安装
 
-1. 打开 [Windows 1.1.55 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.55)，下载名称以 `x64-setup.exe` 结尾的安装包。
+1. 打开 [Windows 1.1.60 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.60)，下载名称以 `x64-setup.exe` 结尾的安装包。
 2. 运行安装程序，完成安装后打开「红果桌面版」。
 3. 从「发现」直接开始浏览，或通过分类剧库、搜索、排行榜寻找想看的内容。
 
-**[下载 1.1.55 安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.55/hongguo-desktop-1.1.55-remote-signing-x64-setup.exe)** · **[Gitee 下载](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.55/hongguo-desktop-1.1.55-remote-signing-x64-setup.exe)**
+**[下载 1.1.60 安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.60/hongguo-desktop-1.1.60-remote-signing-x64-setup.exe)** · **[Gitee 下载](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.60/hongguo-desktop-1.1.60-remote-signing-x64-setup.exe)**
 
 - 面向 Windows 10 / 11 的 x64 设备。
 - 不需要另外安装 Node.js、Docker，或手动配置本地内容服务。
@@ -30,13 +30,13 @@ FFmpeg 不再随安装包分发，首次需要兼容转码时自动下载约 82 
 Release 同时提供 `SHA256SUMS.txt` 和应用内更新使用的 `.sig` 文件。普通安装只需下载 `.exe`。需要校验时，可在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\hongguo-desktop-1.1.55-remote-signing-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\hongguo-desktop-1.1.60-remote-signing-x64-setup.exe -Algorithm SHA256
 ```
 
-1.1.55 安装包的 SHA-256：
+1.1.60 安装包的 SHA-256：
 
 ```text
-f0d0b422c65e1d569f3816a740e6da4e91e1905d4395da0ac610975091b48876
+27d038d52f7b08ac557caa0d31b263db2e4e556c565b909fda30bc55734c0aaf
 ```
 
 ## Windows 界面预览
@@ -112,6 +112,12 @@ f0d0b422c65e1d569f3816a740e6da4e91e1905d4395da0ac610975091b48876
 - 覆盖安装保留应用数据。重要片单建议先通过设置导出 JSON 备份。
 - 收藏、稍后再看、观看记录和播放设置保存在本机用户数据目录；登录后可使用对应的云端同步能力。
 - 本仓库提供 GitHub 下载入口；应用内更新继续使用客户端配置的更新渠道。
+
+### 1.1.60 更新摘要
+
+- 修复短剧、电影、电视剧和漫剧详情请求的域名选择。
+- 内容设备资料与接口路由统一更新，服务暂时离线时保留上次有效配置。
+- 内容配置更新保留现有播放设备、账号和观看记录。失败后请重新打开页面重试。
 
 ### 1.1.55 更新摘要
 
@@ -320,9 +326,9 @@ f0d0b422c65e1d569f3816a740e6da4e91e1905d4395da0ac610975091b48876
 
 ### 下载安装
 
-**果子TV 1.0.24**：**[Gitee 下载 APK](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/tv-v1.0.24/guozi-tv-1.0.24-universal.apk)** · **[GitHub 下载 APK](https://github.com/a312354805/hongguo-desktop/releases/download/tv-v1.0.24/guozi-tv-1.0.24-universal.apk)**。
+**果子TV 1.0.27**：**[Gitee 下载 APK](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/tv-v1.0.27/guozi-tv-1.0.27-universal.apk)** · **[GitHub 下载 APK](https://github.com/a312354805/hongguo-desktop/releases/download/tv-v1.0.27/guozi-tv-1.0.27-universal.apk)**。
 
-[TV 1.0.24 Gitee 发行页](https://gitee.com/weboo_admin/hongguo-desktop/releases/tag/tv-v1.0.24) · [GitHub 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/tv-v1.0.24)
+[TV 1.0.27 Gitee 发行页](https://gitee.com/weboo_admin/hongguo-desktop/releases/tag/tv-v1.0.27) · [GitHub 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/tv-v1.0.27)
 
 1. 下载 APK，通过 U 盘、电视文件管理器或 ADB 传到电视上安装。
 2. 如系统询问，允许当前文件管理器或安装来源安装应用。
@@ -349,7 +355,7 @@ f0d0b422c65e1d569f3816a740e6da4e91e1905d4395da0ac610975091b48876
 在已配置 ADB 并连接电视后执行：
 
 ```sh
-adb install -r guozi-tv-1.0.24-universal.apk
+adb install -r guozi-tv-1.0.27-universal.apk
 ```
 
 #### 安装包校验
@@ -359,8 +365,14 @@ adb install -r guozi-tv-1.0.24-universal.apk
 当前 APK 的 SHA-256：
 
 ```text
-972de127ef057205929f864857a6cce7b68d218e4aa660227493f8e493096432
+54076610678b6f3e4e8cf6c4ac15ff963a65d9ef80ae7669291da4f6ba06789d
 ```
+
+### 1.0.27 更新摘要
+
+- 修复短剧、电影、电视剧和漫剧详情请求的域名选择。
+- 支持从服务端统一更新内容设备资料与接口路由，离线时保留上次有效配置。
+- 保留现有播放设备、登录状态、观看记录和设置。请求失败后请手动重新打开页面。
 
 ### 1.0.24 更新摘要
 
