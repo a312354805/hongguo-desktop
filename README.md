@@ -1,22 +1,24 @@
-# 红果桌面版 · 果子TV
+# 果述 · 果子TV
 
-为 Windows PC 打造的非官方红果短剧客户端。用更适合桌面的布局，浏览短剧与漫剧、切换推荐故事、管理片单，并接着上次的进度继续看。
+果述（原「红果桌面版」）是为 Windows PC 打造的非官方红果短剧客户端。用更适合桌面的布局，浏览短剧与漫剧、切换推荐故事、管理片单，并接着上次的进度继续看。
 
 另提供 **果子TV**：面向 Android 电视和遥控器重新设计的大屏客户端，支持热播精选、分类剧库、手机扫码输入、账号同步与应用内更新。两个客户端共用本仓库与这份说明。
 
 [Windows 下载](#windows-下载安装) · [果子TV 介绍与安装](#果子tv) · [GitHub 发行版](https://github.com/a312354805/hongguo-desktop/releases) · [Gitee 发行版](https://gitee.com/weboo_admin/hongguo-desktop/releases) · [反馈问题](https://github.com/a312354805/hongguo-desktop/issues)
 
-> **Windows 1.1.60** · Windows 10 / 11 x64 · 约 **29.26 MiB**。
+> **Windows 1.1.70** · Windows 10 / 11 x64 · 约 **29.48 MiB**。
 
 > **果子TV 1.0.27** · Android 5.0 及以上 · 约 **10.58 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
 
 ## Windows 下载安装
 
-1. 打开 [Windows 1.1.60 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.60)，下载名称以 `x64-setup.exe` 结尾的安装包。
-2. 运行安装程序，完成安装后打开「红果桌面版」。
-3. 从「发现」直接开始浏览，或通过分类剧库、搜索、排行榜寻找想看的内容。
+**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.70/hongguo-desktop-1.1.70-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.70/hongguo-desktop-1.1.70-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.70)
 
-**[下载 1.1.60 安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.60/hongguo-desktop-1.1.60-remote-signing-x64-setup.exe)** · **[Gitee 下载](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.60/hongguo-desktop-1.1.60-remote-signing-x64-setup.exe)**
+首次安装时，下载并运行以 `x64-setup.exe` 结尾的文件。安装完成后打开「果述」，从「发现」开始浏览，或通过分类剧库、搜索和排行榜找剧。
+
+已有安装版的用户可以在设置中检查更新。本次升级将自动清理可识别的旧版「红果桌面版」，保留登录状态、观看记录及下载内容。
+
+如在线更新时提示「请先关闭其他客户端窗口」，请暂停视频播放，进入设置页面等待约 1 分钟后重新尝试安装。若仍无法更新，请完全退出软件后，手动下载安装包覆盖安装，无需提前卸载。
 
 - 面向 Windows 10 / 11 的 x64 设备。
 - 不需要另外安装 Node.js、Docker，或手动配置本地内容服务。
@@ -30,13 +32,13 @@ FFmpeg 不再随安装包分发，首次需要兼容转码时自动下载约 82 
 Release 同时提供 `SHA256SUMS.txt` 和应用内更新使用的 `.sig` 文件。普通安装只需下载 `.exe`。需要校验时，可在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\hongguo-desktop-1.1.60-remote-signing-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\hongguo-desktop-1.1.70-remote-signing-x64-setup.exe -Algorithm SHA256
 ```
 
-1.1.60 安装包的 SHA-256：
+1.1.70 安装包的 SHA-256：
 
 ```text
-27d038d52f7b08ac557caa0d31b263db2e4e556c565b909fda30bc55734c0aaf
+ca5031c0a7c58938b6185d4c3ea83535ee79a2fda6870fc9b84294c38a70edca
 ```
 
 ## Windows 界面预览
@@ -111,7 +113,14 @@ Get-FileHash .\hongguo-desktop-1.1.60-remote-signing-x64-setup.exe -Algorithm SH
 - 安装版支持启动后检查更新，也可以在设置中手动检查；下载与安装前会询问用户。
 - 覆盖安装保留应用数据。重要片单建议先通过设置导出 JSON 备份。
 - 收藏、稍后再看、观看记录和播放设置保存在本机用户数据目录；登录后可使用对应的云端同步能力。
-- 本仓库提供 GitHub 下载入口；应用内更新继续使用客户端配置的更新渠道。
+- 可从 GitHub 或 Gitee 下载安装包，也可以直接在应用内更新。
+
+### 1.1.70 更新摘要
+
+- 红果桌面版更名为「果述」，启用新图标。首页优先展示缓存内容，快速滑动时优先加载停留的视频。
+- 发现页和播放器可分别设置连播。发现页开启连播会切换到下一部剧，关闭后会接着播放同剧下一集。
+- 同一部剧看过两集后，可从「详情」下方的「继续播放」进入播放器。从历史记录续播时，返回即可查看剧集详情。
+- 优化观看进度同步和搜索、分类列表恢复，修复切换频道后部分视频无法播放、进度圆点不动和安装更新误报多开的问题。
 
 ### 1.1.60 更新摘要
 
