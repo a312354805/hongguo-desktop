@@ -6,13 +6,13 @@
 
 [Windows 下载](#windows-下载安装) · [果子TV 介绍与安装](#果子tv) · [GitHub 发行版](https://github.com/a312354805/hongguo-desktop/releases) · [Gitee 发行版](https://gitee.com/weboo_admin/hongguo-desktop/releases) · [反馈问题](https://github.com/a312354805/hongguo-desktop/issues)
 
-> **Windows 1.1.70** · Windows 10 / 11 x64 · 约 **29.48 MiB**。
+> **Windows 1.1.71** · Windows 10 / 11 x64 · 约 **29.48 MiB**。
 
 > **果子TV 1.0.27** · Android 5.0 及以上 · 约 **10.58 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
 
 ## Windows 下载安装
 
-**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.70/hongguo-desktop-1.1.70-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.70/hongguo-desktop-1.1.70-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.70)
+**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.71/hongguo-desktop-1.1.71-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.71/hongguo-desktop-1.1.71-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.71)
 
 首次安装时，下载并运行以 `x64-setup.exe` 结尾的文件。安装完成后打开「果述」，从「发现」开始浏览，或通过分类剧库、搜索和排行榜找剧。
 
@@ -32,13 +32,13 @@ FFmpeg 不再随安装包分发，首次需要兼容转码时自动下载约 82 
 Release 同时提供 `SHA256SUMS.txt` 和应用内更新使用的 `.sig` 文件。普通安装只需下载 `.exe`。需要校验时，可在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\hongguo-desktop-1.1.70-remote-signing-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\hongguo-desktop-1.1.71-remote-signing-x64-setup.exe -Algorithm SHA256
 ```
 
-1.1.70 安装包的 SHA-256：
+1.1.71 安装包的 SHA-256：
 
 ```text
-ca5031c0a7c58938b6185d4c3ea83535ee79a2fda6870fc9b84294c38a70edca
+3ea72733f22b05ccc35d76167cfdf4b70c121e7e7f1dd8c898988fec92658fc7
 ```
 
 ## Windows 界面预览
@@ -115,7 +115,7 @@ ca5031c0a7c58938b6185d4c3ea83535ee79a2fda6870fc9b84294c38a70edca
 - 收藏、稍后再看、观看记录和播放设置保存在本机用户数据目录；登录后可使用对应的云端同步能力。
 - 可从 GitHub 或 Gitee 下载安装包，也可以直接在应用内更新。
 
-### 1.1.70 更新摘要
+### 1.1.71 更新摘要
 
 - 红果桌面版更名为「果述」，启用新图标。首页优先展示缓存内容，快速滑动时优先加载停留的视频。
 - 发现页和播放器可分别设置连播。发现页开启连播会切换到下一部剧，关闭后会接着播放同剧下一集。
