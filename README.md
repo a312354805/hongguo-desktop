@@ -6,13 +6,13 @@
 
 [Windows 下载](#windows-下载安装) · [果子TV 介绍与安装](#果子tv) · [GitHub 发行版](https://github.com/a312354805/hongguo-desktop/releases) · [Gitee 发行版](https://gitee.com/weboo_admin/hongguo-desktop/releases) · [反馈问题](https://github.com/a312354805/hongguo-desktop/issues)
 
-> **Windows 1.1.71** · Windows 10 / 11 x64 · 约 **29.48 MiB**。
+> **Windows 1.1.78** · Windows 10 / 11 x64 · 约 **29.49 MiB**。
 
-> **果子TV 1.0.27** · Android 5.0 及以上 · 约 **10.58 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
+> **果子TV 1.0.30** · Android 5.0 及以上 · 约 **10.60 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
 
 ## Windows 下载安装
 
-**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.71/hongguo-desktop-1.1.71-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.71/hongguo-desktop-1.1.71-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.71)
+**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.78/hongguo-desktop-1.1.78-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.78/hongguo-desktop-1.1.78-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.78)
 
 首次安装时，下载并运行以 `x64-setup.exe` 结尾的文件。安装完成后打开「果述」，从「发现」开始浏览，或通过分类剧库、搜索和排行榜找剧。
 
@@ -32,13 +32,13 @@ FFmpeg 不再随安装包分发，首次需要兼容转码时自动下载约 82 
 Release 同时提供 `SHA256SUMS.txt` 和应用内更新使用的 `.sig` 文件。普通安装只需下载 `.exe`。需要校验时，可在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\hongguo-desktop-1.1.71-remote-signing-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\hongguo-desktop-1.1.78-remote-signing-x64-setup.exe -Algorithm SHA256
 ```
 
-1.1.71 安装包的 SHA-256：
+1.1.78 安装包的 SHA-256：
 
 ```text
-3ea72733f22b05ccc35d76167cfdf4b70c121e7e7f1dd8c898988fec92658fc7
+774b38638c48b474575226d62de5d2f582829cfc56c2ef02ad7214c050dea60a
 ```
 
 ## Windows 界面预览
@@ -71,7 +71,7 @@ Get-FileHash .\hongguo-desktop-1.1.71-remote-signing-x64-setup.exe -Algorithm SH
 
 ### 我的下载：管理本机离线片库
 
-按剧集整理已下载内容，查看已下载与总集数，播放本机分集，或补下载尚未保存的分集。
+按剧集整理已下载内容，查看已下载与总集数，播放本机分集，或补下载尚未保存的分集。新下载的视频按集保存，保留原始内容，仅可使用下载时的 Windows 账户在本机果述播放器内播放。原有 MP4 不受影响。
 
 ![我的下载：整剧封面、下载进度与离线播放](docs/screenshots/downloads.png)
 
@@ -87,7 +87,7 @@ Get-FileHash .\hongguo-desktop-1.1.71-remote-signing-x64-setup.exe -Algorithm SH
 | 个人片单 | 我的收藏、稍后再看、最近观看、我的预约、追更列表与未看完更新数量提示 |
 | 账号同步 | 支持红果 App 扫码及手机号登录，使用云端片单与观看进度同步；预约等账号功能需要登录 |
 | 桌面体验 | 默认中文深色界面、可折叠侧栏、系统托盘、无原生标题栏小窗与可自定义老板键；鼠标移出小窗后隐藏视频信息和控制栏，小窗下仍控制同一播放窗口 |
-| 本机下载 | 整剧封面卡片、已下载 / 总集数、分集离线播放、补下载、任务管理及合并 |
+| 本机下载 | 整剧封面卡片、已下载 / 总集数、分集离线播放、补下载和任务管理 |
 | 数据与更新 | 缓存占用查看与清理、JSON 备份导出 / 导入、安装版应用内检查更新与下载安装；设置页顶部提供 GitHub 项目信息与 TV 版 Gitee 下载入口 |
 
 清晰度、弹幕、账号同步及预约等功能以具体内容和上游接口实际支持情况为准。
@@ -114,6 +114,13 @@ Get-FileHash .\hongguo-desktop-1.1.71-remote-signing-x64-setup.exe -Algorithm SH
 - 覆盖安装保留应用数据。重要片单建议先通过设置导出 JSON 备份。
 - 收藏、稍后再看、观看记录和播放设置保存在本机用户数据目录；登录后可使用对应的云端同步能力。
 - 可从 GitHub 或 Gitee 下载安装包，也可以直接在应用内更新。
+
+### 1.1.78 更新摘要
+
+- 下载时保留视频原始内容，不进行二次转码。
+- 新下载的视频仅能在本机的果述播放器内播放，需使用下载时的 Windows 账户。原有 MP4 不受影响。
+- 已移除下载合并功能，视频按集保存。
+- 修复升级或清理缓存后，发现页卡在封面并提示先读取剧集目录的问题。
 
 ### 1.1.71 更新摘要
 
@@ -335,9 +342,9 @@ Get-FileHash .\hongguo-desktop-1.1.71-remote-signing-x64-setup.exe -Algorithm SH
 
 ### 下载安装
 
-**果子TV 1.0.27**：**[Gitee 下载 APK](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/tv-v1.0.27/guozi-tv-1.0.27-universal.apk)** · **[GitHub 下载 APK](https://github.com/a312354805/hongguo-desktop/releases/download/tv-v1.0.27/guozi-tv-1.0.27-universal.apk)**。
+**果子TV 1.0.30**：**[Gitee 下载 APK](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/tv-v1.0.30/guozi-tv-1.0.30-universal.apk)** · **[GitHub 下载 APK](https://github.com/a312354805/hongguo-desktop/releases/download/tv-v1.0.30/guozi-tv-1.0.30-universal.apk)**。
 
-[TV 1.0.27 Gitee 发行页](https://gitee.com/weboo_admin/hongguo-desktop/releases/tag/tv-v1.0.27) · [GitHub 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/tv-v1.0.27)
+[TV 1.0.30 Gitee 发行页](https://gitee.com/weboo_admin/hongguo-desktop/releases/tag/tv-v1.0.30) · [GitHub 发行页](https://github.com/a312354805/hongguo-desktop/releases/tag/tv-v1.0.30)
 
 1. 下载 APK，通过 U 盘、电视文件管理器或 ADB 传到电视上安装。
 2. 如系统询问，允许当前文件管理器或安装来源安装应用。
@@ -364,7 +371,7 @@ Get-FileHash .\hongguo-desktop-1.1.71-remote-signing-x64-setup.exe -Algorithm SH
 在已配置 ADB 并连接电视后执行：
 
 ```sh
-adb install -r guozi-tv-1.0.27-universal.apk
+adb install -r guozi-tv-1.0.30-universal.apk
 ```
 
 #### 安装包校验
@@ -374,8 +381,13 @@ adb install -r guozi-tv-1.0.27-universal.apk
 当前 APK 的 SHA-256：
 
 ```text
-54076610678b6f3e4e8cf6c4ac15ff963a65d9ef80ae7669291da4f6ba06789d
+6616f9561c63ec89b748898e932937d8d149c733ffcbcada73134393287d77fc
 ```
+
+### 1.0.30 更新摘要
+
+- 更新剧集详情和分集加载，支持自动获取最新的内容配置。
+- 升级设备注册与配置保护，保持免登录使用。更新后首次启动请保持联网。
 
 ### 1.0.27 更新摘要
 
