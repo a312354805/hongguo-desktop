@@ -6,13 +6,13 @@
 
 [Windows 下载](#windows-下载安装) · [果子TV 介绍与安装](#果子tv) · [GitHub 发行版](https://github.com/a312354805/hongguo-desktop/releases) · [Gitee 发行版](https://gitee.com/weboo_admin/hongguo-desktop/releases) · [反馈问题](https://github.com/a312354805/hongguo-desktop/issues)
 
-> **Windows 1.1.78** · Windows 10 / 11 x64 · 约 **29.49 MiB**。
+> **Windows 1.1.84** · Windows 10 / 11 x64 · 约 **29.49 MiB**。
 
 > **果子TV 1.0.30** · Android 5.0 及以上 · 约 **10.60 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
 
 ## Windows 下载安装
 
-**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.78/hongguo-desktop-1.1.78-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.78/hongguo-desktop-1.1.78-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.78)
+**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.84/hongguo-desktop-1.1.84-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.84/hongguo-desktop-1.1.84-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.84)
 
 首次安装时，下载并运行以 `x64-setup.exe` 结尾的文件。安装完成后打开「果述」，从「发现」开始浏览，或通过分类剧库、搜索和排行榜找剧。
 
@@ -32,13 +32,13 @@ FFmpeg 不再随安装包分发，首次需要兼容转码时自动下载约 82 
 Release 同时提供 `SHA256SUMS.txt` 和应用内更新使用的 `.sig` 文件。普通安装只需下载 `.exe`。需要校验时，可在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\hongguo-desktop-1.1.78-remote-signing-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\hongguo-desktop-1.1.84-remote-signing-x64-setup.exe -Algorithm SHA256
 ```
 
-1.1.78 安装包的 SHA-256：
+1.1.84 安装包的 SHA-256：
 
 ```text
-774b38638c48b474575226d62de5d2f582829cfc56c2ef02ad7214c050dea60a
+70696c3e6ee1392469bb02f71967acb7e1240d8f3b7c404d8581cd257ecd346a
 ```
 
 ## Windows 界面预览
@@ -82,9 +82,9 @@ Get-FileHash .\hongguo-desktop-1.1.78-remote-signing-x64-setup.exe -Algorithm SH
 | 发现视频流 | 推荐 / 漫剧 / 真人剧 / 关注，滚轮与上下键切换、频道缓存、后续内容预取、点击播放或暂停 |
 | 找剧 | 分类剧库、关键词搜索、热播排行榜、新剧、预约入口 |
 | 剧集播放 | 选集、上一集 / 下一集、断点续播、自动连播、弹幕开关、全屏 |
-| 播放设置 | 多档倍速、音量与静音、可用清晰度切换、完整画面 / 等比铺满 / 拉伸铺满 |
+| 播放设置 | 多档倍速、音量与静音、流畅优先、画质优先和固定清晰度、完整画面 / 等比铺满 / 拉伸铺满 |
 | 定时停止 | 15 / 30 / 60 / 90 分钟后停止播放 |
-| 个人片单 | 我的收藏、稍后再看、最近观看、我的预约、追更列表与未看完更新数量提示 |
+| 个人片单 | 我的收藏、稍后再看、最近观看（支持批量删除及清理已看完的本机记录）、我的预约、追更列表与未看完更新数量提示 |
 | 账号同步 | 支持红果 App 扫码及手机号登录，使用云端片单与观看进度同步；预约等账号功能需要登录 |
 | 桌面体验 | 默认中文深色界面、可折叠侧栏、系统托盘、无原生标题栏小窗与可自定义老板键；鼠标移出小窗后隐藏视频信息和控制栏，小窗下仍控制同一播放窗口 |
 | 本机下载 | 整剧封面卡片、已下载 / 总集数、分集离线播放、补下载和任务管理 |
@@ -114,6 +114,15 @@ Get-FileHash .\hongguo-desktop-1.1.78-remote-signing-x64-setup.exe -Algorithm SH
 - 覆盖安装保留应用数据。重要片单建议先通过设置导出 JSON 备份。
 - 收藏、稍后再看、观看记录和播放设置保存在本机用户数据目录；登录后可使用对应的云端同步能力。
 - 可从 GitHub 或 Gitee 下载安装包，也可以直接在应用内更新。
+
+### 1.1.84 更新摘要
+
+- 新增流畅优先、画质优先、固定清晰度三种模式。
+- 优化画质切换，减少黑屏和等待。
+- 优化自动连播，根据网速智能预加载下一集。
+- 修复推荐页偶尔加载空白的问题。
+- “最近观看”支持单条删除、批量删除和一键清理已看完的记录，仅影响本机。
+- 优化观看进度同步，支持失败自动重试及重启后继续同步。
 
 ### 1.1.78 更新摘要
 
