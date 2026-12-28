@@ -6,13 +6,13 @@
 
 [Windows 下载](#windows-下载安装) · [果子TV 介绍与安装](#果子tv) · [GitHub 发行版](https://github.com/a312354805/hongguo-desktop/releases) · [Gitee 发行版](https://gitee.com/weboo_admin/hongguo-desktop/releases) · [反馈问题](https://github.com/a312354805/hongguo-desktop/issues)
 
-> **Windows 1.1.84** · Windows 10 / 11 x64 · 约 **29.49 MiB**。
+> **Windows 1.1.87** · Windows 10 / 11 x64 · 约 **29.50 MiB**。
 
 > **果子TV 1.0.30** · Android 5.0 及以上 · 约 **10.60 MiB**。TV 安装包已提供 GitHub / Gitee 下载入口。
 
 ## Windows 下载安装
 
-**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.84/hongguo-desktop-1.1.84-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.84/hongguo-desktop-1.1.84-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.84)
+**[Gitee 下载安装包](https://gitee.com/weboo_admin/hongguo-desktop/releases/download/v1.1.87/hongguo-desktop-1.1.87-remote-signing-x64-setup.exe)** · **[GitHub 下载安装包](https://github.com/a312354805/hongguo-desktop/releases/download/v1.1.87/hongguo-desktop-1.1.87-remote-signing-x64-setup.exe)** · [完整更新说明](https://github.com/a312354805/hongguo-desktop/releases/tag/v1.1.87)
 
 首次安装时，下载并运行以 `x64-setup.exe` 结尾的文件。安装完成后打开「果述」，从「发现」开始浏览，或通过分类剧库、搜索和排行榜找剧。
 
@@ -32,13 +32,13 @@ FFmpeg 不再随安装包分发，首次需要兼容转码时自动下载约 82 
 Release 同时提供 `SHA256SUMS.txt` 和应用内更新使用的 `.sig` 文件。普通安装只需下载 `.exe`。需要校验时，可在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\hongguo-desktop-1.1.84-remote-signing-x64-setup.exe -Algorithm SHA256
+Get-FileHash .\hongguo-desktop-1.1.87-remote-signing-x64-setup.exe -Algorithm SHA256
 ```
 
-1.1.84 安装包的 SHA-256：
+1.1.87 安装包的 SHA-256：
 
 ```text
-70696c3e6ee1392469bb02f71967acb7e1240d8f3b7c404d8581cd257ecd346a
+62da1e088a8c6db99f6c0842ddc0a22d603594e03c4dd98adc65222cd862a529
 ```
 
 ## Windows 界面预览
@@ -114,6 +114,15 @@ Get-FileHash .\hongguo-desktop-1.1.84-remote-signing-x64-setup.exe -Algorithm SH
 - 覆盖安装保留应用数据。重要片单建议先通过设置导出 JSON 备份。
 - 收藏、稍后再看、观看记录和播放设置保存在本机用户数据目录；登录后可使用对应的云端同步能力。
 - 可从 GitHub 或 Gitee 下载安装包，也可以直接在应用内更新。
+
+### 1.1.87 更新摘要
+
+- 新增评论、点赞、回复及剧集评分功能。
+- 新增剧集详情页观众评分与剧评展示。
+- 优化推荐算法，减少重复推荐。
+- 支持从精彩片段开始播放。
+- 优化视频预加载，滑动切换更流畅。
+- 修复评论数量显示异常及推荐内容不足的问题。
 
 ### 1.1.84 更新摘要
 
